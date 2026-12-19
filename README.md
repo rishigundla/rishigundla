@@ -18,9 +18,11 @@ Data Engineering and Analytics
 
 ## About Me
 
-Senior Business Intelligence Engineer with over six years of experience across SaaS, analytics consulting, and ad tech. I own the data lifecycle from pipeline to data model, semantic layer, and executive dashboard.
+Senior Business Intelligence Engineer with over six years of experience across SaaS, analytics consulting, and ad tech, blending Data Engineering, Business Intelligence, and AI driven automation to help organizations make smarter, faster, and more trusted decisions.
 
-At Nutanix, I build Medallion pipelines on Databricks with PySpark, Spark Declarative Pipelines, Auto Loader, and Lakeflow Connect change data capture. I model Gold tables in SQL, define governed KPIs as Unity Catalog Metric Views, and enforce data quality checks, row level security, and column masking. On top of that layer I deliver Power BI, Tableau, and AI/BI Dashboards, and Genie Agents that answer business questions in natural language.
+At Nutanix, I build Medallion pipelines on Databricks with PySpark, batch and streaming ingestion through Auto Loader and Lakeflow Connect CDC, and data quality checks. I model Gold tables in SQL, define governed KPIs in Unity Catalog Metric Views, enforce role based access control, row level security, and column masking, and deliver Power BI, Tableau, and AI/BI dashboards with Genie Agents for conversational analytics.
+
+My core strength is end to end ownership: understanding the business question, translating it into modern data architecture, and delivering reliable, governed, AI ready pipelines, data models, and dashboards.
 
 I work with AI in the loop every day: Claude Code, Cursor AI, and MCP integrations are part of how I plan, build, and validate data work.
 
@@ -81,11 +83,11 @@ I work with AI in the loop every day: Claude Code, Cursor AI, and MCP integratio
 </tr>
 <tr>
 <td valign="top">Apr 2024 to Present</td>
-<td><b>Senior Business Intelligence Engineer</b>, Nutanix<br/>Medallion pipelines on Databricks with Spark Declarative Pipelines and Lakeflow Connect CDC, star schemas and Unity Catalog Metric Views, data quality and governance, and Power BI, Tableau, AI/BI Dashboards and Genie Agents for business teams.</td>
+<td><b>Senior Business Intelligence Engineer</b>, Nutanix<br/>Medallion pipelines on Databricks with batch and streaming ingestion through Auto Loader and Lakeflow Connect CDC, star schemas and Unity Catalog Metric Views, data quality and governance with RBAC, and Power BI, Tableau, AI/BI Dashboards and Genie Agents for business teams.</td>
 </tr>
 <tr>
 <td valign="top">Apr 2023 to Apr 2024</td>
-<td><b>Analytics Consultant</b>, phData<br/>Tableau and Power BI consulting engagements, from requirements to prototypes and dashboards, with SQL, Tableau Prep, DAX and Power Query.</td>
+<td><b>Analytics Consultant</b>, phData<br/>Tableau and Power BI consulting engagements, from requirements to prototypes and dashboards, with SQL, Tableau Prep data cleansing and preparation, DAX and Power Query.</td>
 </tr>
 <tr>
 <td valign="top">Aug 2021 to Apr 2023</td>
