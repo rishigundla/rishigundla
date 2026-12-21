@@ -239,7 +239,7 @@ I work with AI in the loop every day: Claude Code, Cursor AI, and MCP integratio
 </tr>
 <tr>
 <td valign="top">2016 to 2020</td>
-<td><b>Bachelor of Engineering, Electronics and Communications Engineering</b><br/>Atharva College of Engineering</td>
+<td><b>Bachelor of Engineering, Electronics and Telecommunication Engineering</b><br/>Atharva College of Engineering</td>
 </tr>
 </table>
 
